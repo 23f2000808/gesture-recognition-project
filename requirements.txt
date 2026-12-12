@@ -1,3 +1,5 @@
+rtmlib==0.0.16
+mpose==1.2
 # Core dependencies for Yoga Pose Estimation & ML Classification
 mediapipe>=1.2.3
 opencv-python>=4.8.0

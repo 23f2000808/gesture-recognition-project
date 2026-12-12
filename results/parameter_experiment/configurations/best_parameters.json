@@ -1,0 +1,64 @@
+{
+  "Random Forest": {
+    "search_method": "RandomizedSearchCV (30 iters)",
+    "best_params": {
+      "n_estimators": 300,
+      "min_samples_split": 10,
+      "min_samples_leaf": 1,
+      "max_features": "sqrt",
+      "max_depth": 30
+    },
+    "search_wall_time_sec": 100.93,
+    "cv_macro_f1_mean": 0.934556,
+    "cv_macro_f1_std": 0.009257
+  },
+  "SVM": {
+    "search_method": "GridSearchCV (54 configs)",
+    "best_params": {
+      "C": 10,
+      "gamma": 0.001,
+      "kernel": "rbf"
+    },
+    "search_wall_time_sec": 3.522,
+    "cv_macro_f1_mean": 0.924094,
+    "cv_macro_f1_std": 0.011482
+  },
+  "KNN": {
+    "search_method": "GridSearchCV (126 configs)",
+    "best_params": {
+      "metric": "manhattan",
+      "n_neighbors": 5,
+      "p": 1,
+      "weights": "uniform"
+    },
+    "search_wall_time_sec": 11.596,
+    "cv_macro_f1_mean": 0.926793,
+    "cv_macro_f1_std": 0.019248
+  },
+  "Gradient Boosting": {
+    "search_method": "RandomizedSearchCV (20 iters)",
+    "best_params": {
+      "subsample": 1.0,
+      "n_estimators": 150,
+      "min_samples_leaf": 2,
+      "max_features": "sqrt",
+      "max_depth": 2,
+      "learning_rate": 0.2
+    },
+    "search_wall_time_sec": 164.574,
+    "cv_macro_f1_mean": 0.941058,
+    "cv_macro_f1_std": 0.009465
+  },
+  "Decision Tree": {
+    "search_method": "GridSearchCV (160 configs)",
+    "best_params": {
+      "criterion": "entropy",
+      "max_depth": 10,
+      "min_samples_leaf": 4,
+      "min_samples_split": 15
+    },
+    "search_wall_time_sec": 14.558,
+    "cv_macro_f1_mean": 0.898238,
+    "cv_macro_f1_std": 0.021309
+  }
+}
