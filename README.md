@@ -163,6 +163,32 @@ python src/predict.py --image "DATASET/TEST/downdog/00000000.jpg" --json
 
 ---
 
+## 🔬 Parameter Experimentation Suite (`parameter_experiment` branch)
+
+To reproduce the systematic hyperparameter sweeps, Grid/Randomized Search optimization, feature engineering ablation, 10 analytical graphs, and academic report:
+
+```powershell
+# 1. Run full experiment suite (5-fold StratifiedGroupKFold, Phase 2, 3, 5, 6, 8)
+.\.venv\Scripts\python.exe -u src/run_parameter_experiments.py
+
+# Or resume from completed CSV checkpoints in results/parameter_experiment/
+.\.venv\Scripts\python.exe -u src/run_parameter_experiments.py --resume
+
+# 2. Generate all 10 high-resolution PNG graphs
+.\.venv\Scripts\python.exe src/generate_experiment_graphs.py
+
+# 3. Run inference using the best experimental model artifact
+.\.venv\Scripts\python.exe src/predict.py --image "DATASET/TEST/tree/00000000.jpg" --model "results/parameter_experiment/models/best_experimental_model.joblib"
+```
+
+All experimental outputs are stored under `results/parameter_experiment/`:
+- **Report**: `results/parameter_experiment/Parameter_Experimentation_Report.md`
+- **CSV Metrics**: `baseline_results.csv`, `random_forest_results.csv`, `svm_results.csv`, `knn_results.csv`, `gradient_boosting_results.csv`, `hyperparameter_optimization.csv`, `feature_ablation_results.csv`, `cross_validation_results.csv`, `test_set_results.csv`, `experiment_summary.csv`
+- **Configurations & Model**: `configurations/best_parameters.json`, `configurations/final_test_details.json`, `models/best_experimental_model.joblib`
+- **Graphs (300 DPI)**: 10 PNG figures in `results/parameter_experiment/graphs/`
+
+---
+
 ## 📊 Summary of Experimental Results
 
 ### 5-Fold Stratified Cross-Validation (Training Set: 1,035 samples)

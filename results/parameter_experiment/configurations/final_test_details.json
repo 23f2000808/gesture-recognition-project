@@ -1,0 +1,92 @@
+{
+  "best_model": "Gradient Boosting",
+  "classes": [
+    "downdog",
+    "goddess",
+    "plank",
+    "tree",
+    "warrior2"
+  ],
+  "confusion_matrix": [
+    [
+      93,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      78,
+      0,
+      1,
+      1
+    ],
+    [
+      4,
+      0,
+      111,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      68,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      107
+    ]
+  ],
+  "classification_report": {
+    "downdog": {
+      "precision": 0.9587628865979382,
+      "recall": 0.9893617021276596,
+      "f1-score": 0.9738219895287958,
+      "support": 94.0
+    },
+    "goddess": {
+      "precision": 1.0,
+      "recall": 0.975,
+      "f1-score": 0.9873417721518988,
+      "support": 80.0
+    },
+    "plank": {
+      "precision": 0.9910714285714286,
+      "recall": 0.9652173913043478,
+      "f1-score": 0.9779735682819384,
+      "support": 115.0
+    },
+    "tree": {
+      "precision": 0.9855072463768116,
+      "recall": 1.0,
+      "f1-score": 0.9927007299270073,
+      "support": 68.0
+    },
+    "warrior2": {
+      "precision": 0.9907407407407407,
+      "recall": 1.0,
+      "f1-score": 0.9953488372093023,
+      "support": 107.0
+    },
+    "accuracy": 0.9849137931034483,
+    "macro avg": {
+      "precision": 0.9852164604573839,
+      "recall": 0.9859158186864014,
+      "f1-score": 0.9854373794197885,
+      "support": 464.0
+    },
+    "weighted avg": {
+      "precision": 0.9851738742215579,
+      "recall": 0.9849137931034483,
+      "f1-score": 0.9849128111136067,
+      "support": 464.0
+    }
+  }
+}
